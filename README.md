@@ -4,7 +4,7 @@ Front-End Developer from **Turkey**. I specialize in **JavaScript** and have a p
 
 ---
 
-### 🌐 Follow Me
+### Follow Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/cuneydbolukoglu/)
 [![Medium](https://img.shields.io/badge/Medium-000000?logo=medium&logoColor=white&style=flat)](https://cuneyd.medium.com/)
@@ -13,7 +13,7 @@ Front-End Developer from **Turkey**. I specialize in **JavaScript** and have a p
 
 ---
 
-### 🛠️ Skills
+### Skills
 
 ![Javascript](https://img.shields.io/badge/Javascript-333.svg?logo=javascript&logoColor=#F7DF1E&style=flat)
 ![React](https://img.shields.io/badge/React-333.svg?logo=react&logoColor=#61DAFB&style=flat)
@@ -22,7 +22,7 @@ Front-End Developer from **Turkey**. I specialize in **JavaScript** and have a p
 
 ---
 
-## 🚀 Projects
+## Projects
 
 ### <img src="https://avatars.githubusercontent.com/u/151626010?s=200&v=4" style="width: 20px" alt="Muscle Password Logo" /> Muscle Password
 **Strong random password generator | Chrome Extension**
