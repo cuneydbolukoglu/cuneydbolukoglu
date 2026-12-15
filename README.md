@@ -1,18 +1,14 @@
-<div>
-
 # Cüneyd
 
 **Senior Front-End Developer · Turkey 🇹🇷**
 
 I build modern, scalable web applications with React, Next.js and TypeScript,<br>
-and take them cross-platform with React Native.
+and cross-platform mobile apps for iOS and Android with React Native.
 
 [LinkedIn](https://www.linkedin.com/in/cuneydbolukoglu/) &nbsp;•&nbsp;
 [Medium](https://cuneyd.medium.com/) &nbsp;•&nbsp;
 [CodePen](https://codepen.io/cuneyd) &nbsp;•&nbsp;
 [Stack Overflow](https://stackoverflow.com/users/14733959/cuneyd)
-
-</div>
 
 ---
 
