@@ -28,7 +28,18 @@ and cross-platform mobile apps for iOS and Android with React Native.
 
 A lightweight Chrome extension that generates strong, secure random passwords right in your browser.
 
-**[Add to Chrome →](https://chromewebstore.google.com/detail/muscle-password/iimjcckbcjoehbfekigjpnlgmjllmgdk)** &nbsp;&nbsp; [Visit website](http://musclepassword.com)
+**[Add to Chrome →](https://chromewebstore.google.com/detail/muscle-password/iimjcckbcjoehbfekigjpnlgmjllmgdk)**
+
+</td>
+</tr>
+<tr>
+<td>
+
+📡 MqttExt
+
+An open-source project focused on MQTT, extending real-time messaging and communication capabilities.
+
+**[Add to Chrome →](https://chromewebstore.google.com/detail/mqtt-ext/pbnecbbbbffggkjnnchgdnfljodbdakc)**
 
 </td>
 </tr>
