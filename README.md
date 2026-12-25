@@ -1,6 +1,6 @@
 # Cüneyd
 
-**Senior Front-End Developer · Turkey 🇹🇷**
+**Senior Front-End Developer · Türkiye**
 
 I build modern, scalable web applications with React, Next.js and TypeScript,<br>
 and cross-platform mobile apps for iOS and Android with React Native.
