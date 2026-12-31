@@ -1,4 +1,4 @@
-## Hi there 👋
+### Hi there 👋
 
 ## About
 I’m a Senior Front-End Developer focused on building modern, scalable and high-performance web applications with React, Next.js and TypeScript. I also develop cross-platform mobile applications for iOS and Android using React Native.
@@ -9,8 +9,6 @@ I’m passionate about exploring new technologies and turning complex requiremen
 
 
 [LinkedIn](https://www.linkedin.com/in/cuneydbolukoglu/) · [Medium](https://cuneyd.medium.com/) · [CodePen](https://codepen.io/cuneyd) · [Stack Overflow](https://stackoverflow.com/users/14733959/cuneyd)
-
----
 
 ## Focus
 
